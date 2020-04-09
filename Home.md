@@ -1,5 +1,5 @@
 Welcome to the hello-world wiki!
-# C++ Primer第五版学习
+# 1 C++ Primer第五版学习
 ## 第一章 预备知识
 ### 1.1 C语言编译原理
   计算机语言要处理两个概念--数据和算法。数据是程序使用和处理的信息，而算法是程序使用的方法（见图1.1）。![](https://github.com/princewang/hello-world/blob/master/Image%202.jpg)
@@ -95,3 +95,4 @@ int main()
   -仅仅返回类型不同不足以成为函数的重载。\
 **C++ 是如何做到函数重载的**：\
 C++代码在编译时会根据参数列表对函数进行重命名，例如void Swap(int a, int b)会被重命名为_Swap_int_int，void Swap(float x, float y)会被重命名为_Swap_float_float。当发生函数调用时，编译器会根据传入的实参去逐个匹配，以选择对应的函数，如果匹配失败，编译器就会报错，这叫做重载决议（Overload Resolution）。
+# 2 python

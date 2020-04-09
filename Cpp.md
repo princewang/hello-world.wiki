@@ -95,3 +95,5 @@ int main()
   -仅仅返回类型不同不足以成为函数的重载。\
 **C++ 是如何做到函数重载的**：\
 C++代码在编译时会根据参数列表对函数进行重命名，例如void Swap(int a, int b)会被重命名为_Swap_int_int，void Swap(float x, float y)会被重命名为_Swap_float_float。当发生函数调用时，编译器会根据传入的实参去逐个匹配，以选择对应的函数，如果匹配失败，编译器就会报错，这叫做重载决议（Overload Resolution）。
+# 工作学习记录
+## 2020/4/9

@@ -25,4 +25,31 @@
 普通模式匹配算法，其实现过程没有任何技巧，就是简单粗暴地拿一个串同另一个串中的字符一一比对，得到最终结果。
 
 例如，使用普通模式匹配算法判断串 A（"abcac"）是否为串 B（"ababcabacabab"）子串的判断过程
-
+```code
+#include <stdio.h>
+#include <string.h>
+//串普通模式匹配算法的实现函数，其中 B是伪主串，A是伪子串
+int mate(char * B,char *A){
+    int i=0,j=0;
+    while (i<strlen(B) && j<strlen(A)) {
+        if (B[i]==A[j]) {
+            i++;
+            j++;
+        }else{
+            i=i-j+1;
+            j=0;
+        }
+    }
+    //跳出循环有两种可能，i=strlen(B)说明已经遍历完主串，匹配失败；j=strlen(A),说明子串遍历完成，在主串中成功匹配
+    if (j==strlen(A)) {
+        return i-strlen(A)+1;
+    }
+    //运行到此，为i==strlen(B)的情况
+    return 0;
+}
+int main() {
+    int number=mate("ababcabcacbab", "abcac");
+    printf("%d",number);
+    return 0;
+}
+```

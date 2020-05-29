@@ -139,5 +139,32 @@ C++代码在编译时会根据参数列表对函数进行重命名，例如void 
 ```
 **2.指针**\
 内存为变量分配存储空间的首个字节单元的地址, 称之为该变量的地址。地址用来标识每一个存储单元, 方便用户对存储单元中的数据进行正确的访问。在高级语言中地址形象地称为指针。\
+a.使用new操作符来分配内存
+```
+#include <iostream>
+
+using namespace std;
+int main()
+{
+    int *pt = new int;
+    *pt = 10;
+
+    cout << "int ";
+    cout << "value = " << *pt << ",location: " << pt << endl;
+
+    double *pd = new double;
+    *pd = 10.0123;
+
+    cout << "double ";
+    cout << "value = " << *pd << ",location:" << pd << endl;
+    cout << "size of pt = " << sizeof(pt);
+    cout << ",size of *pt =" << sizeof(*pt) << endl;
+    cout << "size of pd = " << sizeof(pd);
+    cout << ",size of *pd =" << sizeof(*pd) << endl;
+    return 0;
+}
+
+```
+b.使用delete操作符来释放内存\
 # 工作学习记录
 ## 2020/4/9

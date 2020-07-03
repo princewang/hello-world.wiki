@@ -60,3 +60,4 @@ int main()
 }
 ```
 # 5.PCA算法原理（主成分分析）
+https://www.zhihu.com/question/41120789?sort=created
